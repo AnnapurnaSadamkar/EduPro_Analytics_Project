@@ -1,0 +1,218 @@
+# EduPro Instructor Performance and Course Quality Evaluation
+
+## 1. Introduction
+
+The rapid growth of online learning platforms has transformed the way students access education and professional training. As competition among e-learning platforms increases, maintaining high-quality courses and effective instructors becomes essential for learner satisfaction and platform success. Data analytics plays a significant role in understanding user behavior, instructor performance, course quality, and enrollment trends.
+
+This project focuses on analyzing data from the EduPro Online Learning Platform. The objective is to evaluate instructor effectiveness, course performance, and key factors influencing student enrollments. By applying data preprocessing, exploratory data analysis, KPI evaluation, and visualization techniques, valuable insights can be generated to support better decision-making.
+
+---
+
+## 2. Problem Statement
+
+Online learning platforms manage large volumes of data related to users, instructors, courses, and transactions. However, raw data alone cannot provide meaningful insights.
+
+The primary problem addressed in this project is:
+
+* Evaluating instructor performance using ratings and experience.
+* Measuring course quality across different categories and levels.
+* Identifying top-performing instructors.
+* Understanding enrollment patterns and trends.
+* Generating actionable insights for improving platform performance.
+
+The project aims to transform raw educational data into meaningful business intelligence through data analytics.
+
+---
+
+## 3. Dataset Description
+
+The dataset used in this project consists of four interconnected sheets:
+
+### Users Dataset
+
+Contains learner information:
+
+* UserID
+* UserName
+* Age
+* Gender
+* Email
+
+Total Records: 3,000
+
+### Teachers Dataset
+
+Contains instructor information:
+
+* TeacherID
+* TeacherName
+* Age
+* Gender
+* Expertise
+* YearsOfExperience
+* TeacherRating
+
+Total Records: 60
+
+### Courses Dataset
+
+Contains course details:
+
+* CourseID
+* CourseName
+* CourseCategory
+* CourseType
+* CourseLevel
+* CoursePrice
+* CourseDuration
+* CourseRating
+
+Total Records: 60
+
+### Transactions Dataset
+
+Contains enrollment and payment records:
+
+* TransactionID
+* UserID
+* CourseID
+* TransactionDate
+* Amount
+* PaymentMethod
+* TeacherID
+
+Total Records: 10,000
+
+The datasets were merged using common identifiers such as UserID, CourseID, and TeacherID to create a unified analytical dataset.
+
+---
+
+## 4. Data Cleaning and Preprocessing
+
+Data preprocessing was performed to ensure data quality and consistency before analysis.
+
+The following steps were carried out:
+
+* Loaded all Excel sheets using Pandas.
+* Verified data types of all columns.
+* Checked for missing values.
+* Checked for duplicate records.
+* Converted transaction dates into proper datetime format.
+* Merged datasets using common keys.
+* Renamed duplicate columns for clarity:
+
+  * UserAge
+  * UserGender
+  * TeacherAge
+  * TeacherGender
+* Generated a merged dataset for advanced analysis.
+
+Results:
+
+* Missing Values: 0
+* Duplicate Records: 0
+* Cleaned Dataset Successfully Generated
+
+---
+
+## 5. Exploratory Data Analysis (EDA)
+
+Exploratory Data Analysis was conducted to understand patterns and relationships within the dataset.
+
+Key analyses included:
+
+### Instructor Rating Distribution
+
+Teacher ratings were analyzed to understand overall instructor performance across the platform.
+
+### Course Rating Analysis
+
+Average ratings were compared across different course categories.
+
+### Expertise Analysis
+
+Instructor ratings were grouped according to expertise areas such as:
+
+* Marketing
+* Machine Learning
+* Programming
+* Cybersecurity
+* Finance
+* Artificial Intelligence
+
+### Course Level Analysis
+
+Course ratings were analyzed across:
+
+* Beginner
+* Intermediate
+* Advanced
+
+### Enrollment Analysis
+
+Student enrollments were evaluated to identify the most popular instructors and courses.
+
+Several visualizations were created using Matplotlib to support data interpretation.
+
+---
+
+## 6. KPI Analysis
+
+The following Key Performance Indicators (KPIs) were calculated:
+
+### Average Teacher Rating
+
+3.12
+
+Measures overall instructor performance on the platform.
+
+### Average Course Rating
+
+3.10
+
+Measures overall course quality and learner satisfaction.
+
+### Experience Impact Score
+
+0.598
+
+Represents the correlation between teaching experience and instructor ratings.
+
+### Rating Consistency Index
+
+0.95
+
+Measures variation in instructor ratings across the platform.
+
+### Enrollment Influence Ratio
+
+166.67
+
+Represents the average enrollment impact across instructors.
+
+These KPIs provide quantitative measures of platform quality and effectiveness.
+
+---
+
+## 7. Results and Findings
+
+The analysis produced several important findings:
+
+* Marketing instructors achieved the highest average ratings.
+* Machine Learning instructors also demonstrated strong performance.
+* Advanced-level courses received lower ratings compared to Beginner and Intermediate courses.
+* A positive correlation (0.598) exists between instructor experience and ratings.
+* Highly rated instructors attracted significantly more enrollments.
+* Instructor quality plays an important role in learner engagement and platform success.
+
+Top-rated instructors were identified and ranked based on performance metrics.
+
+---
+
+## 8. Conclusion
+
+This project successfully analyzed instructor performance, course quality, and enrollment trends using data analytics techniques. Through preprocessing, exploratory analysis, KPI evaluation, and visualization, meaningful insights were generated from the EduPro dataset.
+
+The findings indicate that instructor expertise, experience, and course quality strongly influence learner satisfaction and enrollment behavior. The developed analytics dashboard provides an effective tool for monitoring platform performance and supporting data-driven decision-making.
+
+Future improvements may include predictive analytics, recommendation systems, and machine learning models for forecasting enrollments and learner success.

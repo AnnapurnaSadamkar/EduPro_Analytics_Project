@@ -1,0 +1,23 @@
+# Executive Summary
+
+## EduPro Instructor Performance and Course Quality Evaluation
+
+This project focuses on analyzing instructor performance, course quality, and enrollment trends within the EduPro online learning platform. The objective was to develop a data-driven framework for evaluating teaching effectiveness and identifying factors that influence learner satisfaction and platform success.
+
+The analysis utilized four datasets consisting of Users, Teachers, Courses, and Transactions. These datasets were cleaned, validated, and merged to create a unified analytical dataset containing 10,000 transaction records and 24 attributes.
+
+Several exploratory data analysis techniques were applied to understand instructor ratings, course ratings, expertise performance, enrollment behavior, and the relationship between teaching experience and learner satisfaction. Key Performance Indicators (KPIs) were also developed to measure platform effectiveness.
+
+### Key Findings
+
+* Average Teacher Rating: 3.12
+* Average Course Rating: 3.10
+* Experience Impact Score: 0.598
+* Rating Consistency Index: 0.95
+* Enrollment Influence Ratio: 166.67
+
+The analysis revealed a moderate positive relationship between instructor experience and ratings. Marketing and Machine Learning instructors achieved the highest performance scores, while highly rated instructors attracted significantly greater enrollments compared to lower-rated instructors.
+
+Interactive dashboards were developed using Streamlit to visualize instructor performance, course quality metrics, expertise analysis, enrollment trends, and KPI summaries. These dashboards provide stakeholders with a user-friendly platform for monitoring educational quality and supporting strategic decision-making.
+
+Overall, the project demonstrates how data analytics can be leveraged to improve online education platforms through evidence-based evaluation of instructors, courses, and learner engagement patterns.
